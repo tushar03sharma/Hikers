@@ -158,8 +158,8 @@ export default function HeroSection() {
               <h1 className="text-5xl sm:text-6xl md:text-7xl font-black leading-[1.05] tracking-tight">
                 <span className="text-white">Conquer the</span>
                 <br />
-                <span className="relative">
-                  <span className="bg-gradient-to-r from-accent via-primary-300 to-secondary-300 bg-clip-text text-transparent">
+                <span className="relative inline-block pb-1">
+                  <span className="bg-gradient-to-r from-primary-300 via-white to-primary-100 bg-clip-text text-transparent">
                     Himalayas
                   </span>
                   {/* Underline accent */}
@@ -167,7 +167,7 @@ export default function HeroSection() {
                     initial={{ scaleX: 0 }}
                     animate={{ scaleX: 1 }}
                     transition={{ delay: 1, duration: 0.8, ease: 'easeOut' }}
-                    className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-accent to-primary-400 rounded-full origin-left"
+                    className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary-500 via-white to-primary-300 rounded-full origin-left"
                   />
                 </span>
                 <br />

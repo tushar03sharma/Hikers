@@ -31,8 +31,8 @@ export const galleryImages = [
   },
   {
     id: 4,
-    url: 'https://images.unsplash.com/photo-1587474260584-136574297664?w=1200&q=80',
-    thumb: 'https://images.unsplash.com/photo-1587474260584-136574297664?w=600&q=70',
+    url: '/trek-6.png',
+    thumb: '/trek-6.png',
     caption: 'Valley of Flowers in Full Bloom',
     trek: 'Valley of Flowers Trek',
     category: 'Flora',
@@ -41,8 +41,8 @@ export const galleryImages = [
   },
   {
     id: 5,
-    url: 'https://images.unsplash.com/photo-1506905489489-53bb1cf8f7e5?w=1200&q=80',
-    thumb: 'https://images.unsplash.com/photo-1506905489489-53bb1cf8f7e5?w=600&q=70',
+    url: '/dayara-bugyal.png',
+    thumb: '/dayara-bugyal.png',
     caption: 'Dayara Bugyal Golden Meadow',
     trek: 'Dayara Bugyal Trek',
     category: 'Landscapes',
